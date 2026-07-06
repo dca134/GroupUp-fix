@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GroupUp - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">G</span>Group<span>Up</span></a>
+      <nav class="nav">
+        <a class="active" href="index.html"><span class="nav-icon icon-home"></span>Home</a>
+        <a href="search.html"><span class="nav-icon icon-search"></span>Search Partners</a>
+        <a href="groups.html"><span class="nav-icon icon-groups"></span>Groups</a>
+        <a href="messages.html"><span class="nav-icon icon-messages"></span>Messages</a>
+        <a href="calendar.html"><span class="nav-icon icon-calendar"></span>Calendar</a>
+        <a href="profile.html"><span class="nav-icon icon-profile"></span>My Profile</a>
+      </nav>
+      <div class="side-card">
+        <div class="user-row">
+          <div class="avatar">AM</div>
+          <div>
+            <strong>Alex Malex</strong>
+            <div class="meta">Computer Science</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="page">
+      <header class="topbar">
+        <div class="title">
+          <h1>Welcome back, Alex</h1>
+          <p>Find study partners, plan better sessions, and keep every group moving.</p>
+        </div>
+        <div class="row">
+          <button class="icon-btn" title="Notifications">◔</button>
+          <a class="btn secondary" href="profile.html">My profile</a>
+        </div>
+      </header>
+
+      <section class="grid dashboard-grid">
+        <div class="grid">
+          <div class="panel hero-panel">
+            <div class="search-actions">
+              <form class="searchbar">
+                <span>⌕</span>
+                <input type="search" placeholder="Search partners, skills..." />
+                <a class="btn" href="search.html">Search</a>
+              </form>
+              <div class="quick-actions">
+                <a class="quick-action" href="search.html"><strong>⌕</strong>Find</a>
+                <a class="quick-action" href="groups.html"><strong>＋</strong>Group</a>
+                <a class="quick-action" href="calendar.html"><strong>□</strong>Plan</a>
+                <a class="quick-action" href="messages.html"><strong>☏</strong>Chat</a>
+              </div>
+            </div>
+          </div>
+
+          <section class="panel pad">
+            <div class="section-head">
+              <h3>Upcoming study sessions</h3>
+              <a class="link" href="calendar.html">View calendar</a>
+            </div>
+            <div class="list">
+              <div class="item">
+                <div class="avatar green">DS</div>
+                <div><p class="item-title">Data Structures Study Group</p><div class="meta">Today · Engineering 201 · 4:00-6:00 PM</div></div>
+                <span class="tag green">4 people</span>
+              </div>
+              <div class="item">
+                <div class="avatar indigo">Σ</div>
+                <div><p class="item-title">Calculus II Problem Session</p><div class="meta">Tomorrow · Library room 3B · 10:00 AM</div></div>
+                <span class="tag indigo">2 people</span>
+              </div>
+              <div class="item">
+                <div class="avatar coral">AI</div>
+                <div><p class="item-title">AI Ethics Discussion</p><div class="meta">Thursday · Online · 4:30 PM</div></div>
+                <span class="tag coral">New</span>
+              </div>
+            </div>
+          </section>
+
+          <div class="grid two-cols">
+            <section class="panel pad">
+              <div class="section-head">
+                <h3>Active groups</h3>
+                <a class="link" href="groups.html">View all</a>
+              </div>
+              <div class="list">
+                <div class="item"><div class="avatar green">CS</div><div><p class="item-title">CS201 Algorithms</p><div class="meta">6 members · active now</div></div><span class="tag">Active</span></div>
+                <div class="item"><div class="avatar indigo">M</div><div><p class="item-title">Math 241</p><div class="meta">5 members · 2 tasks</div></div><span class="tag indigo">Today</span></div>
+              </div>
+            </section>
+
+            <section class="panel pad">
+              <div class="section-head">
+                <h3>Suggested partners</h3>
+                <a class="link" href="search.html">Find more</a>
+              </div>
+              <div class="list">
+                <div class="item"><div class="avatar coral">SP</div><div><p class="item-title">Sarah Patel</p><div class="meta">Data Structures · Algorithms</div></div><a class="btn secondary" href="messages.html">Connect</a></div>
+                <div class="item"><div class="avatar indigo">EP</div><div><p class="item-title">Ethan Park</p><div class="meta">Discrete Math · Python</div></div><a class="btn secondary" href="messages.html">Connect</a></div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <aside class="grid">
+          <section class="panel pad">
+            <div class="section-head">
+              <h3>May 2025</h3>
+              <span class="meta">3 sessions</span>
+            </div>
+            <div class="calendar-mini">
+              <div class="day-name">S</div><div class="day-name">M</div><div class="day-name">T</div><div class="day-name">W</div><div class="day-name">T</div><div class="day-name">F</div><div class="day-name">S</div>
+              <div class="day">18</div><div class="day">19</div><div class="day active">20</div><div class="day">21</div><div class="day">22</div><div class="day">23</div><div class="day">24</div>
+            </div>
+          </section>
+
+          <section class="panel pad">
+            <div class="section-head">
+              <h3>Study goal</h3>
+              <span class="tag">68%</span>
+            </div>
+            <p class="muted">Finals prep · 41 of 60 hours completed</p>
+            <div class="progress"><span style="width: 68%"></span></div>
+          </section>
+
+          <section class="panel pad">
+            <div class="section-head">
+              <h3>Messages</h3>
+              <a class="link" href="messages.html">View all</a>
+            </div>
+            <div class="list">
+              <div class="item"><div class="avatar">JK</div><div><p class="item-title">Jordan Kim</p><div class="meta">Are we still on for 10?</div></div><span class="tag">2m</span></div>
+              <div class="item"><div class="avatar coral">PP</div><div><p class="item-title">Priya Patel</p><div class="meta">Shared a study resource</div></div><span class="event-dot"></span></div>
+            </div>
+          </section>
+        </aside>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GroupUp - Search Partners</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">G</span>Group<span>Up</span></a>
+      <nav class="nav">
+        <a href="index.html"><span class="nav-icon icon-home"></span>Home</a>
+        <a class="active" href="search.html"><span class="nav-icon icon-search"></span>Search Partners</a>
+        <a href="groups.html"><span class="nav-icon icon-groups"></span>Groups</a>
+        <a href="messages.html"><span class="nav-icon icon-messages"></span>Messages</a>
+        <a href="calendar.html"><span class="nav-icon icon-calendar"></span>Calendar</a>
+        <a href="profile.html"><span class="nav-icon icon-profile"></span>My Profile</a>
+      </nav>
+      <div class="side-card"><div class="user-row"><div class="avatar">AM</div><div><strong>Alex Malex</strong><div class="meta">Computer Science</div></div></div></div>
+    </aside>
+
+    <main class="page">
+      <header class="topbar">
+        <div class="title">
+          <h2>Search partners</h2>
+          <p>Match with students by subject, skill level, schedule, and study style.</p>
+        </div>
+        <a class="btn" href="messages.html">New message</a>
+      </header>
+
+      <section class="grid search-layout">
+        <aside class="panel pad filters">
+          <form class="searchbar">
+            <span>⌕</span>
+            <input type="search" placeholder="Name, subject, or skill" />
+          </form>
+          <div>
+            <h3>Filters</h3>
+            <label class="check-row"><input type="checkbox" checked> Computer Science</label>
+            <label class="check-row"><input type="checkbox"> Mathematics</label>
+            <label class="check-row"><input type="checkbox"> Product Design</label>
+          </div>
+          <div>
+            <h3>Skill level</h3>
+            <div class="chips">
+              <span class="tag">Intermediate</span>
+              <span class="tag indigo">Advanced</span>
+              <span class="tag coral">Project work</span>
+            </div>
+          </div>
+        </aside>
+
+        <section class="grid">
+          <div class="section-head">
+            <h3>Recommended for you</h3>
+            <span class="meta">6 results</span>
+          </div>
+          <div class="partner-list">
+            <article class="partner-card">
+              <div class="avatar coral">SJ</div>
+              <div class="partner-main">
+                <h4>Sarah Jenkins</h4>
+                <div class="chips"><span class="tag coral">Computer Science</span><span class="tag">Algorithms</span></div>
+                <p class="muted">Focused 90 minute sessions, exam prep, and data structure practice.</p>
+              </div>
+              <div class="partner-actions">
+                <span class="match">94% match</span>
+                <a class="btn" href="profile.html">View profile</a>
+              </div>
+            </article>
+            <article class="partner-card">
+              <div class="avatar indigo">JW</div>
+              <div class="partner-main">
+                <h4>James Wilson</h4>
+                <div class="chips"><span class="tag indigo">Mathematics</span><span class="tag">Linear Algebra</span></div>
+                <p class="muted">Proof practice, whiteboard problem solving, and weekly review sessions.</p>
+              </div>
+              <div class="partner-actions">
+                <span class="match">88% match</span>
+                <a class="btn" href="profile.html">View profile</a>
+              </div>
+            </article>
+            <article class="partner-card">
+              <div class="avatar green">EC</div>
+              <div class="partner-main">
+                <h4>Emily Chen</h4>
+                <div class="chips"><span class="tag green">Web Development</span><span class="tag">UI</span></div>
+                <p class="muted">Evening availability for project review, interface polish, and debugging.</p>
+              </div>
+              <div class="partner-actions">
+                <span class="match">82% match</span>
+                <a class="btn" href="profile.html">View profile</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

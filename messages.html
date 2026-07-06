@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GroupUp - Messages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">G</span>Group<span>Up</span></a>
+      <nav class="nav">
+        <a href="index.html"><span class="nav-icon icon-home"></span>Home</a>
+        <a href="search.html"><span class="nav-icon icon-search"></span>Search Partners</a>
+        <a href="groups.html"><span class="nav-icon icon-groups"></span>Groups</a>
+        <a class="active" href="messages.html"><span class="nav-icon icon-messages"></span>Messages</a>
+        <a href="calendar.html"><span class="nav-icon icon-calendar"></span>Calendar</a>
+        <a href="profile.html"><span class="nav-icon icon-profile"></span>My Profile</a>
+      </nav>
+      <div class="side-card"><div class="user-row"><div class="avatar">AM</div><div><strong>Alex Malex</strong><div class="meta">Computer Science</div></div></div></div>
+    </aside>
+
+    <main class="page">
+      <section class="panel message-layout">
+        <aside class="chat-list pad">
+          <div class="section-head"><h3>Messages</h3><span class="tag coral">3 new</span></div>
+          <form class="searchbar"><span>⌕</span><input type="search" placeholder="Search chats..." /></form>
+          <div class="list" style="margin-top: 16px;">
+            <div class="item"><div class="avatar coral">SJ</div><div><p class="item-title">Sarah Jenkins</p><div class="meta">That logic works perfectly.</div></div><span class="tag">Now</span></div>
+            <div class="item"><div class="avatar indigo">JW</div><div><p class="item-title">James Wilson</p><div class="meta">Can we sync at 4 PM?</div></div><span class="tag indigo">2</span></div>
+            <div class="item"><div class="avatar green">EC</div><div><p class="item-title">Emily Chen</p><div class="meta">Sent you the files.</div></div><span class="meta">Yesterday</span></div>
+            <div class="item"><div class="avatar">MK</div><div><p class="item-title">Michael K.</p><div class="meta">Thanks for the help.</div></div><span class="meta">Jan 18</span></div>
+          </div>
+        </aside>
+
+        <section class="chat-main">
+          <header class="pad section-head" style="margin: 0; border-bottom: 1px solid var(--line);">
+            <div class="row"><div class="avatar coral">SJ</div><div><h3 style="margin: 0;">Sarah Jenkins</h3><div class="meta">Online now · Data Structures</div></div></div>
+            <div class="row"><button class="icon-btn" title="Call">☎</button><button class="icon-btn" title="More">⋯</button></div>
+          </header>
+
+          <div class="pad list chat-messages">
+            <div class="bubble">Hey! I reviewed the documentation you sent. The structure looks very solid.</div>
+            <div class="message-time">10:42 AM</div>
+            <div class="bubble out">Great. Do you want to meet later to review the final slides?</div>
+            <div class="message-time out">Seen · 10:44 AM</div>
+            <div class="bubble">Yes, 4 PM works. I will also send a couple of screenshots for the presentation.</div>
+            <div class="message-time">10:45 AM</div>
+          </div>
+
+          <form class="composer">
+            <button class="icon-btn" title="Attach">＋</button>
+            <input class="field" type="text" placeholder="Start typing your message..." />
+            <button class="btn">Send</button>
+          </form>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

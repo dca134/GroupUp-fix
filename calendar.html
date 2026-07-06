@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GroupUp - Calendar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">G</span>Group<span>Up</span></a>
+      <nav class="nav">
+        <a href="index.html"><span class="nav-icon icon-home"></span>Home</a>
+        <a href="search.html"><span class="nav-icon icon-search"></span>Search Partners</a>
+        <a href="groups.html"><span class="nav-icon icon-groups"></span>Groups</a>
+        <a href="messages.html"><span class="nav-icon icon-messages"></span>Messages</a>
+        <a class="active" href="calendar.html"><span class="nav-icon icon-calendar"></span>Calendar</a>
+        <a href="profile.html"><span class="nav-icon icon-profile"></span>My Profile</a>
+      </nav>
+      <div class="side-card"><div class="user-row"><div class="avatar">AM</div><div><strong>Alex Malex</strong><div class="meta">Computer Science</div></div></div></div>
+    </aside>
+
+    <main class="page">
+      <header class="topbar">
+        <div class="title">
+          <h2>Calendar</h2>
+          <p>Plan January study sessions and keep every meeting visible.</p>
+        </div>
+        <div class="row"><button class="btn secondary">Month</button><button class="btn">＋ Add event</button></div>
+      </header>
+
+      <section class="grid dashboard-grid">
+        <div class="panel pad">
+          <div class="section-head"><h3>January 2026</h3><div class="row"><button class="icon-btn">‹</button><button class="icon-btn">›</button></div></div>
+          <div class="calendar-big">
+            <div class="day-name">Mon</div><div class="day-name">Tue</div><div class="day-name">Wed</div><div class="day-name">Thu</div><div class="day-name">Fri</div><div class="day-name">Sat</div><div class="day-name">Sun</div>
+            <div></div><div></div><div></div>
+            <div class="calendar-cell">1</div><div class="calendar-cell">2</div><div class="calendar-cell">3</div><div class="calendar-cell">4</div>
+            <div class="calendar-cell">5</div><div class="calendar-cell">6</div><div class="calendar-cell">7</div><div class="calendar-cell">8</div><div class="calendar-cell">9</div><div class="calendar-cell">10</div><div class="calendar-cell">11</div>
+            <div class="calendar-cell">12</div><div class="calendar-cell">13</div><div class="calendar-cell">14</div><div class="calendar-cell">15</div><div class="calendar-cell">16</div><div class="calendar-cell">17</div><div class="calendar-cell">18</div>
+            <div class="calendar-cell active">19<br><small>Sync group</small></div><div class="calendar-cell">20</div><div class="calendar-cell">21</div><div class="calendar-cell">22<br><span class="event-dot"></span></div><div class="calendar-cell">23</div><div class="calendar-cell">24</div><div class="calendar-cell">25</div>
+            <div class="calendar-cell">26</div><div class="calendar-cell">27</div><div class="calendar-cell">28<br><span class="event-dot"></span></div><div class="calendar-cell">29</div><div class="calendar-cell">30</div><div class="calendar-cell">31</div>
+          </div>
+        </div>
+
+        <aside class="grid">
+          <section class="panel pad">
+            <div class="section-head"><h3>Today</h3><span class="tag">Mon, Jan 19</span></div>
+            <div class="list">
+              <div class="item"><span class="event-dot"></span><div><p class="item-title">System Architecture Sync</p><div class="meta">11:00 AM · Study</div></div></div>
+              <div class="item"><span class="event-dot" style="background: var(--indigo)"></span><div><p class="item-title">Team Workshop</p><div class="meta">2:00 PM · Workshop</div></div></div>
+              <div class="item"><span class="event-dot" style="background: var(--coral)"></span><div><p class="item-title">AI Ethics Discussion</p><div class="meta">4:30 PM · Meeting</div></div></div>
+            </div>
+          </section>
+
+          <section class="panel pad">
+            <div class="section-head"><h3>Focus goal</h3><span class="tag">75%</span></div>
+            <p class="muted">4 hours of focused study planned today.</p>
+            <div class="progress"><span style="width: 75%"></span></div>
+          </section>
+        </aside>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

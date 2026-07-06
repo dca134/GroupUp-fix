@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GroupUp - Groups</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">G</span>Group<span>Up</span></a>
+      <nav class="nav">
+        <a href="index.html"><span class="nav-icon icon-home"></span>Home</a>
+        <a href="search.html"><span class="nav-icon icon-search"></span>Search Partners</a>
+        <a class="active" href="groups.html"><span class="nav-icon icon-groups"></span>Groups</a>
+        <a href="messages.html"><span class="nav-icon icon-messages"></span>Messages</a>
+        <a href="calendar.html"><span class="nav-icon icon-calendar"></span>Calendar</a>
+        <a href="profile.html"><span class="nav-icon icon-profile"></span>My Profile</a>
+      </nav>
+      <div class="side-card"><div class="user-row"><div class="avatar">AM</div><div><strong>Alex Malex</strong><div class="meta">Computer Science</div></div></div></div>
+    </aside>
+
+    <main class="page">
+      <header class="topbar">
+        <div class="title">
+          <h2>My groups</h2>
+          <p>Keep course teams, workshops, and exam prep sessions organized.</p>
+        </div>
+        <button class="btn">＋ Create group</button>
+      </header>
+
+      <div class="toolbar">
+        <form class="searchbar" style="max-width: 480px; width: 100%;">
+          <span>⌕</span>
+          <input type="search" placeholder="Search groups..." />
+        </form>
+        <div class="chips"><span class="tag">Active</span><span class="tag indigo">Course</span><span class="tag coral">Workshop</span></div>
+      </div>
+
+      <section class="grid three-cols">
+        <article class="mini-card">
+          <div class="section-head"><div class="avatar green">DS</div><span class="tag">CS201</span></div>
+          <h4>Data Structures Study</h4>
+          <p class="muted">12 members online · next sync today at 4 PM.</p>
+          <a class="btn" href="messages.html">Open group</a>
+        </article>
+        <article class="mini-card">
+          <div class="section-head"><div class="avatar indigo">LA</div><span class="tag indigo">MATH</span></div>
+          <h4>Linear Algebra</h4>
+          <p class="muted">5 members online · proof practice and exam notes.</p>
+          <a class="btn" href="messages.html">Open group</a>
+        </article>
+        <article class="mini-card">
+          <div class="section-head"><div class="avatar coral">WD</div><span class="tag coral">DEV</span></div>
+          <h4>Web Dev Workshop</h4>
+          <p class="muted">28 members online · portfolio review this week.</p>
+          <a class="btn" href="messages.html">Open group</a>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
